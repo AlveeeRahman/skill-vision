@@ -1,3 +1,5 @@
+**[Skill Vision on BuildForPeople](https://buildforpeople.dev/p/skill-vision)** is the main page for this project: what it does, who it is for and how to get it.
+
 <p align="center">
   <a href="https://alveeerahman.github.io/skill-vision/"><img src="docs/assets/icon.png" alt="Skill Vision" width="128" height="128"></a>
 </p>
